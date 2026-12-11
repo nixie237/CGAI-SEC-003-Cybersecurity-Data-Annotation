@@ -1,0 +1,9 @@
+﻿code,definition
+REPORTED,"Event has been reported but not yet triaged."
+SUSPECTED,"Evidence suggests an incident but is not yet confirmed."
+UNDER_INVESTIGATION,"Active investigation is ongoing."
+CONFIRMED,"Incident is confirmed by evidence."
+CONTAINED,"Incident is confirmed and containment has been achieved."
+RESOLVED,"Incident is fully remediated and closed."
+FALSE_POSITIVE,"Investigation determined no incident occurred."
+UNKNOWN,"Status cannot be determined from text."

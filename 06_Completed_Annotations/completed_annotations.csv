@@ -1,0 +1,1 @@
+﻿record_id,incident_description,threat_category,severity,suspected_intent,indicator_type,evidence_span,affected_asset,incident_status,recommended_action,confidence,annotation_rationale,annotator_id,guideline_version,annotation_timestamp,review_status

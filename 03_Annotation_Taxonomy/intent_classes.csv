@@ -1,0 +1,5 @@
+﻿code,definition
+MALICIOUS,"Text evidence supports intent to cause harm, deceive, or gain unauthorised access."
+SUSPICIOUS,"Text evidence suggests possible malicious activity but does not support a firm malicious conclusion."
+BENIGN,"Text evidence supports a legitimate explanation for the observed activity."
+UNKNOWN,"Text does not provide sufficient evidence to assess intent."

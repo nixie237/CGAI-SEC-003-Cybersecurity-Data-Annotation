@@ -1,0 +1,106 @@
+﻿<View>
+  <Header value="CyberGuard AI — Incident Annotation (Guideline v1.0)" />
+  <Text name="incident_description" value="$incident_description" />
+
+  <Choices name="threat_category" toName="incident_description" choice="multiple" required="true">
+    <Choice value="T01 Phishing/Social Engineering" />
+    <Choice value="T02 Malware-Related Activity" />
+    <Choice value="T03 Credential Compromise" />
+    <Choice value="T04 Ransomware-Related Activity" />
+    <Choice value="T05 Denial-of-Service" />
+    <Choice value="T06 Insider Threat" />
+    <Choice value="T07 Data Exposure/Exfiltration" />
+    <Choice value="T08 Vulnerability Exploitation" />
+    <Choice value="T09 Unauthorised Access" />
+    <Choice value="T10 Benign Security Event" />
+    <Choice value="T11 Other Security Event" />
+    <Choice value="T12 Insufficient Information" />
+  </Choices>
+
+  <Choices name="severity" toName="incident_description" choice="single" required="true">
+    <Choice value="SEV-1 Critical" />
+    <Choice value="SEV-2 High" />
+    <Choice value="SEV-3 Moderate" />
+    <Choice value="SEV-4 Low" />
+    <Choice value="UNDETERMINED" />
+  </Choices>
+
+  <Choices name="suspected_intent" toName="incident_description" choice="single" required="true">
+    <Choice value="MALICIOUS" />
+    <Choice value="SUSPICIOUS" />
+    <Choice value="BENIGN" />
+    <Choice value="UNKNOWN" />
+  </Choices>
+
+  <Choices name="indicator_type" toName="incident_description" choice="multiple" required="true">
+    <Choice value="IND-SENDER Suspicious sender identity" />
+    <Choice value="IND-ATTACH Unexpected attachment" />
+    <Choice value="IND-LOGIN Unusual login activity" />
+    <Choice value="IND-FAILED Repeated failed authentication" />
+    <Choice value="IND-UNRECOG Unrecognised account activity" />
+    <Choice value="IND-XFER Unexpected data transfer" />
+    <Choice value="IND-DOMAIN Suspicious domain reference" />
+    <Choice value="IND-ENCRYPT Unexpected encryption behaviour" />
+    <Choice value="IND-UNAUTH Unauthorised access alert" />
+    <Choice value="IND-TRAFFIC Unusual network traffic" />
+    <Choice value="IND-VULN Reported system vulnerability" />
+    <Choice value="IND-NONE No observable indicator" />
+  </Choices>
+
+  <Labels name="evidence_span" toName="incident_description">
+    <Label value="Evidence" background="#4A90E2" />
+  </Labels>
+
+  <Choices name="affected_asset" toName="incident_description" choice="multiple" required="true">
+    <Choice value="USER_ACCOUNT" />
+    <Choice value="ENDPOINT" />
+    <Choice value="SERVER" />
+    <Choice value="NETWORK" />
+    <Choice value="EMAIL_SYSTEM" />
+    <Choice value="DATABASE" />
+    <Choice value="CLOUD_RESOURCE" />
+    <Choice value="APPLICATION" />
+    <Choice value="ORGANISATION" />
+    <Choice value="UNKNOWN" />
+  </Choices>
+
+  <Choices name="incident_status" toName="incident_description" choice="single" required="true">
+    <Choice value="REPORTED" />
+    <Choice value="SUSPECTED" />
+    <Choice value="UNDER_INVESTIGATION" />
+    <Choice value="CONFIRMED" />
+    <Choice value="CONTAINED" />
+    <Choice value="RESOLVED" />
+    <Choice value="FALSE_POSITIVE" />
+    <Choice value="UNKNOWN" />
+  </Choices>
+
+  <Choices name="recommended_action" toName="incident_description" choice="multiple" required="true">
+    <Choice value="REVIEW_ALERT" />
+    <Choice value="VERIFY_REPORT" />
+    <Choice value="ESCALATE_TO_SECURITY_TEAM" />
+    <Choice value="RESET_COMPROMISED_CREDENTIALS" />
+    <Choice value="ENABLE_OR_REVIEW_MFA" />
+    <Choice value="ISOLATE_AFFECTED_ENDPOINT" />
+    <Choice value="REVIEW_ACCESS_LOGS" />
+    <Choice value="PRESERVE_RELEVANT_EVIDENCE" />
+    <Choice value="INVESTIGATE_SUSPICIOUS_EMAIL" />
+    <Choice value="PATCH_AFFECTED_SYSTEM" />
+    <Choice value="MONITOR_ACTIVITY" />
+    <Choice value="NO_IMMEDIATE_ACTION" />
+    <Choice value="INSUFFICIENT_INFORMATION" />
+  </Choices>
+
+  <Choices name="confidence" toName="incident_description" choice="single" required="true">
+    <Choice value="HIGH" />
+    <Choice value="MEDIUM" />
+    <Choice value="LOW" />
+  </Choices>
+
+  <TextArea name="annotation_rationale" toName="incident_description"
+            placeholder="2-3 sentences: which evidence supports your label, why you selected it, and what is missing."
+            required="true" rows="4" />
+
+  <TextArea name="annotator_id" toName="incident_description" required="true" rows="1" />
+  <TextArea name="guideline_version" toName="incident_description" required="true" rows="1" editable="false" />
+</View>

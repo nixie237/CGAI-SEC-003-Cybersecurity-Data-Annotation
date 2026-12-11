@@ -1,0 +1,11 @@
+﻿code,definition
+USER_ACCOUNT,"User, service, or admin account"
+ENDPOINT,"Laptop, desktop, mobile device"
+SERVER,"Physical or virtual server"
+NETWORK,"Network segment, firewall, WAF"
+EMAIL_SYSTEM,"Mail server, gateway, or mailbox"
+DATABASE,"Database or data warehouse"
+CLOUD_RESOURCE,"Cloud storage, VM, identity, SaaS tenant"
+APPLICATION,"Web or mobile application"
+ORGANISATION,"Organisational unit or enterprise"
+UNKNOWN,"Cannot determine from text"

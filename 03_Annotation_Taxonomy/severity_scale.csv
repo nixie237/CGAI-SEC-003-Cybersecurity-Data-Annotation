@@ -1,0 +1,6 @@
+﻿code,label,definition,guidance
+SEV-1,Critical,"Evidence indicates a potentially severe security impact requiring urgent defensive attention.","Confirmed active compromise with potential to spread; data loss confirmed; multiple systems affected"
+SEV-2,High,"Evidence indicates significant potential compromise or disruption.","Single endpoint compromised; high-value account suspected; disruption to a critical service"
+SEV-3,Moderate,"Evidence indicates a limited or developing security concern requiring investigation.","Attempted attack blocked; single user impacted; investigation in progress"
+SEV-4,Low,"Evidence indicates a limited concern, preliminary observation or low-impact event.","Resolved false positive; benign user error; informational observation"
+UNDETERMINED,Undetermined,"Available information does not support a reliable severity assessment.","Use only when text truly lacks evidence"

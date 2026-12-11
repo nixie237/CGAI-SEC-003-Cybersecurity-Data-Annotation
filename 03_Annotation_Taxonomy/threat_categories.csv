@@ -1,0 +1,13 @@
+﻿code,name,definition,examples
+T01,Phishing and Social Engineering,"Suspicious communications intended to deceive users or obtain sensitive information.","Spoofed sender, look-alike domain, credential harvesting page, urgent wire request"
+T02,Malware-Related Activity,"Reports of suspected malicious software or suspicious software behaviour.","Unexpected executable, suspicious macros, dropper behaviour, beaconing"
+T03,Credential Compromise,"Potential unauthorised use, exposure or compromise of authentication credentials.","Leaked password, credential stuffing success, exposed API key"
+T04,Ransomware-Related Activity,"Reports involving suspected unauthorised encryption, extortion or ransom demands.","File extension changes, ransom note, Bitcoin demand"
+T05,Denial-of-Service Activity,"Reports involving suspected disruption or degradation of service availability.","Traffic flood, failed auth flood, slow application"
+T06,Insider Threat,"Suspicious activity involving an authorised or formerly authorised individual.","Ex-employee account still active, after-hours unauthorised access by staff"
+T07,Data Exposure or Exfiltration,"Reports involving possible unauthorised disclosure, access or transfer of information.","Large ZIP upload, unusual outbound transfer, database dump"
+T08,Vulnerability Exploitation,"Reports describing suspected exploitation of a software or system weakness.","Public CVE exploited, RCE attempts in logs, unpatched service attacked"
+T09,Unauthorised Access,"Suspected access to systems or accounts without appropriate authorisation.","Login from unknown device, service account misuse, rogue admin action"
+T10,Benign Security Event,"Legitimate or non-malicious activity that may initially appear suspicious.","Late-night work confirmed, marketing email reported as phish, pen-test authorised"
+T11,Other Security Event,"Security-related activity that does not fit the defined categories.","Policy violation without compromise, misconfiguration"
+T12,Insufficient Information,"Records lacking sufficient evidence to support a reliable classification.","Vague reports, missing logs, single unverified user statement"

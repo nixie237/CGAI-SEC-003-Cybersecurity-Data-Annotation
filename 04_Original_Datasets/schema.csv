@@ -1,0 +1,17 @@
+﻿field,type,required,multi_value,allowed_values,notes
+record_id,string,TRUE,FALSE,^CAL-\d{3}$|^BATCH[A-C]-\d{3}$,Unique per record
+incident_description,string,TRUE,FALSE,,Verbatim from source
+threat_category,string,TRUE,TRUE,"T01;T02;T03;T04;T05;T06;T07;T08;T09;T10;T11;T12",Semicolon-separated; T12 mutually exclusive
+severity,string,TRUE,FALSE,"SEV-1;SEV-2;SEV-3;SEV-4;UNDETERMINED",
+suspected_intent,string,TRUE,FALSE,"MALICIOUS;SUSPICIOUS;BENIGN;UNKNOWN",
+indicator_type,string,TRUE,TRUE,"IND-SENDER;IND-ATTACH;IND-LOGIN;IND-FAILED;IND-UNRECOG;IND-XFER;IND-DOMAIN;IND-ENCRYPT;IND-UNAUTH;IND-TRAFFIC;IND-VULN;IND-NONE",Semicolon-separated
+evidence_span,string,TRUE,TRUE,,Exact substring of incident_description
+affected_asset,string,TRUE,TRUE,"USER_ACCOUNT;ENDPOINT;SERVER;NETWORK;EMAIL_SYSTEM;DATABASE;CLOUD_RESOURCE;APPLICATION;ORGANISATION;UNKNOWN",Semicolon-separated
+incident_status,string,TRUE,FALSE,"REPORTED;SUSPECTED;UNDER_INVESTIGATION;CONFIRMED;CONTAINED;RESOLVED;FALSE_POSITIVE;UNKNOWN",
+recommended_action,string,TRUE,TRUE,,Semicolon-separated; see defensive_actions.csv
+confidence,string,TRUE,FALSE,"HIGH;MEDIUM;LOW",
+annotation_rationale,string,TRUE,FALSE,,<=60 words
+annotator_id,string,TRUE,FALSE,^ANNOTATOR-\d{3}$|^AI-SIM-\d{3}$,
+guideline_version,string,TRUE,FALSE,v1.0,Fixed
+annotation_timestamp,string,TRUE,FALSE,,ISO 8601
+review_status,string,TRUE,FALSE,"PENDING;APPROVED;REJECTED;ADJUDICATED",

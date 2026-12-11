@@ -1,0 +1,13 @@
+﻿code,definition
+IND-SENDER,"Suspicious sender identity"
+IND-ATTACH,"Unexpected attachment"
+IND-LOGIN,"Unusual login activity"
+IND-FAILED,"Repeated failed authentication"
+IND-UNRECOG,"Unrecognised account activity"
+IND-XFER,"Unexpected data transfer"
+IND-DOMAIN,"Suspicious domain reference"
+IND-ENCRYPT,"Unexpected encryption behaviour"
+IND-UNAUTH,"Unauthorised access alert"
+IND-TRAFFIC,"Unusual network traffic"
+IND-VULN,"Reported system vulnerability"
+IND-NONE,"No observable indicator"
